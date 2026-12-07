@@ -35,24 +35,13 @@ jobs:
       - name: Eski Derlemeleri Temizle
         run: rm $GITHUB_WORKSPACE/builds/*.cs3 || true
 
-      - name: JDK 17 Ayarla
-        uses: actions/setup-java@v4.6.0
-        with:
-          distribution: adopt
-          java-version: 17
-
-      - name: Android SDK Ayarla
-        uses: android-actions/setup-android@v3.2.2
-        with:
-          packages: "platform-tools"
-
-      - name: Eklentileri Derle
+      # Bu repoda eklentilerin kaynak kodu yok; master'daki hazır .cs3 dosyaları
+      # ve plugins.json olduğu gibi builds dalına kopyalanır.
+      - name: Hazır Eklentileri Kopyala
         run: |
           cd $GITHUB_WORKSPACE/src
-          chmod +x gradlew
-          ./gradlew make makePluginsJson
-          cp **/build/*.cs3 $GITHUB_WORKSPACE/builds
-          cp build/plugins.json $GITHUB_WORKSPACE/builds
+          cp *.cs3 $GITHUB_WORKSPACE/builds
+          cp plugins.json $GITHUB_WORKSPACE/builds
 
       - name: Derlemeleri Yükle
         run: |

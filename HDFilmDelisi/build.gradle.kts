@@ -1,4 +1,4 @@
-version = 19
+version = 21
 
 cloudstream {
     authors     = listOf("kraptor", "ByAyzen", "tarlan-code")

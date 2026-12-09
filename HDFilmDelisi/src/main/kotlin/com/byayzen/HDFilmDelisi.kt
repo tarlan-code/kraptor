@@ -192,13 +192,31 @@ class HDFilmDelisi : MainAPI() {
         }
     }
 
-    // Video bağlantıları bu sürümde yok (oynatıcı alan kilitli).
     override suspend fun loadLinks(
         data: String,
         isCasting: Boolean,
         subtitleCallback: (SubtitleFile) -> Unit,
         callback: (ExtractorLink) -> Unit
-    ): Boolean = false
+    ): Boolean {
+        val targetUrl = runCatching {
+            val node = mapper.readTree(data)
+            node.path("url").asText().takeIf { it.isNotBlank() }
+        }.getOrNull() ?: data
+
+        val userAgent =
+            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        val responseText = runCatching {
+            app.get(targetUrl, headers = mapOf("User-Agent" to userAgent)).text
+        }.getOrNull() ?: return false
+
+        val r1 = Regex("""\\?"(?:videoUrl|embedUrl|url)\\?":\s*\\?"(https?:\\?/\\?/(?:player\.vidmody\.com|pl\.vixolity\.com)\\?/.*?[^"\\]+)\\?"""")
+        val r2 = Regex("""(https?:\\?/\\?/(?:player\.vidmody\.com|pl\.vixolity\.com)\\?/[a-zA-Z0-9=_-]+)""")
+        val match = r1.find(responseText) ?: r2.find(responseText) ?: return false
+        val videoUrl = match.groupValues[1].replace("\\/", "/")
+
+        VidMody().getUrl(videoUrl, targetUrl, subtitleCallback, callback)
+        return true
+    }
 
     private fun jsonLdNodes(document: Document): List<JsonNode> =
         document.select("script[type=application/ld+json]").flatMap { script ->

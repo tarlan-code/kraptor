@@ -880,7 +880,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=fullhdfilmizlesene.now",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 45085,
+    "fileSize": 44585,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -891,12 +891,12 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 73,
+    "version": 74,
     "internalName": "FullHDFilmizlesene",
     "description": "Sinema zevkini evinize kadar getirdik. Türkiye'nin lider Film sitesinde, en yeni filmleri Full HD izleyin.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/FullHDFilmizlesene.cs3",
     "name": "FullHDFilmizlesene",
-    "fileHash": "sha256-1a9dc8203fa9c8ea338f7016dd10d343ac5adb323e80a7a096fb47a765b4b202"
+    "fileHash": "sha256-4b6f9f4a413236c21db4f0e50e39986f6296d20cf94780358da530d8397e0686"
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://fullhdizle.one/&size=48",
@@ -1890,7 +1890,7 @@
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://yesilcamtv.com.tr&size=64",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 19949,
+    "fileSize": 19826,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1899,11 +1899,12 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 5,
+    "version": 6,
     "internalName": "YesilCamTv",
     "description": "Türk sinemasının unutulmaz filmler bu adreste.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/YesilCamTv.cs3",
-    "name": "YesilCamTv"
+    "name": "YesilCamTv",
+    "fileHash": "sha256-8e71d0afb35f0dd8ae853c2bcb2e410a5eb28e85e3e247d9e9eed472d4d21a50"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.youtube.com/&size=128",

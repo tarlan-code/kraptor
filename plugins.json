@@ -313,7 +313,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cizgimax.online",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 40468,
+    "fileSize": 42925,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -323,18 +323,18 @@
     "tvTypes": [
       "Cartoon"
     ],
-    "version": 34,
+    "version": 35,
     "internalName": "CizgiMax",
     "description": "ÇizgiMax ile Çizgi Film izlemek artık daha kolay, donmadan full hd ve reklamsız bir sitedir, içerisinde 700 den fazla çizgi film olan, Bu site bu işi profesyonelce yapıyor.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/CizgiMax.cs3",
     "name": "CizgiMax",
-    "fileHash": "sha256-ffa955ec441700d5e211018d60c1c74c8abf601c42cea8b06b0a91fd7cd36b97"
+    "fileHash": "sha256-c73a7a4b501abede028702d27790fe1681e15e56697fb0ea382b70c9c3d40950"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cizgivedizi.com",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 34640,
+    "fileSize": 42190,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -343,12 +343,12 @@
     "tvTypes": [
       "Cartoon"
     ],
-    "version": 45,
+    "version": 46,
     "internalName": "CizgiveDizi",
     "description": "Ücretsiz bir şekilde çizgi dizi, dizi, anime ve daha fazlasını eski-yeni demeden izleyebilirsiniz.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/CizgiveDizi.cs3",
     "name": "CizgiveDizi",
-    "fileHash": "sha256-76be67363af43695df80213bb889ba129457bf42bfe53bd23031cd4b5ecebe44"
+    "fileHash": "sha256-1594e3d6b1a9d1426b358905e517e51eb3ac9cd5c89f6a557b7ccbfa67c98330"
   },
   {
     "iconUrl": "https://www.ddizi.im/images/logo.png",
@@ -414,7 +414,7 @@
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.dizibox.de&size=16",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 34499,
+    "fileSize": 36076,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -425,12 +425,12 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 36,
+    "version": 37,
     "internalName": "DiziBox",
     "description": "Yabancı Dizi izle, Tüm yabancı dizilerin yeni ve eski sezonlarını full hd izleyebileceğiniz elit site.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziBox.cs3",
     "name": "DiziBox",
-    "fileHash": "sha256-cba199874d98fa4d997d192567ac8f764103cb496b0a56d422886b57569c55d9"
+    "fileHash": "sha256-4854b65c607b12441a3a06ee64ee0b68bf88372ebdcba0cdbb03bf5c47e1e116"
   },
   {
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://dizican.tv&size=128",
@@ -583,7 +583,7 @@
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizipal1206.com&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 30722,
+    "fileSize": 30482,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -594,12 +594,12 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 86,
+    "version": 87,
     "internalName": "DiziPal",
     "description": "En yeni dizileri güvenli ve hızlı şekilde sunar.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziPal.cs3",
     "name": "DiziPal",
-    "fileHash": "sha256-a09e5ec59e06fd0e64e326b8196e4640b3c020c8c84e6a6da0766d9f714c4ce8"
+    "fileHash": "sha256-bc2dad66be4b6640d2b1ff80342b84146c488f9c42d33d70870bf4f9b3758c5e"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizipal932.com&size=128",
@@ -807,7 +807,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.film&sz=%size%",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 34453,
+    "fileSize": 34539,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -817,12 +817,12 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 68,
+    "version": 69,
     "internalName": "FilmMakinesi",
     "description": "Film Makinesi, en yeni ve en güncel filmleri sitemizde full HD kalite farkı ile izleyebilirsiniz. HD film izle denildiğinde akla gelen en kaliteli film izleme sitesi.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/FilmMakinesi.cs3",
     "name": "FilmMakinesi",
-    "fileHash": "sha256-728dbbe402f461cd12f004dee1822dcaafe72d68ee23c514c45237c3d52f2398"
+    "fileHash": "sha256-aaad7f891f210b29a0695692b61006841d421893fc930260e3ca2c838013dccb"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.filmmodu.one/&size=128",
@@ -948,31 +948,10 @@
     "fileHash": "sha256-00a30daa83ac3971a234543f0526bfa841be0e01dfd14aa2f6cfb15ef52d0ae2"
   },
   {
-    "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=http://hdfilmcehennemi.nl",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 76841,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "kraptor"
-    ],
-    "tvTypes": [
-      "Movie",
-      "TvSeries"
-    ],
-    "version": 106,
-    "internalName": "HDFilmCehennemi",
-    "description": "HDFilmCehennemi - Türkiye'nin en hızlı hd film izleme sitesi. Tek ve gerçek HDFilmCehennemi sitesi.",
-    "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/HDFilmCehennemi.cs3",
-    "name": "HDFilmCehennemi",
-    "fileHash": "sha256-b3b88ad3f394caba9824cac73f733a938d9925d8628e7e11534cb3fc292165d3"
-  },
-  {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hdfilmcehennemi.land&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 73316,
+    "fileSize": 73318,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -983,12 +962,12 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 3,
-    "internalName": "HDFilmCehennemi2",
+    "version": 107,
+    "internalName": "HDFilmCehennemi",
     "description": "HDFilmCehennemi (hdfilmcehennemi.land) - SetFilmIzle altyapısı",
-    "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/HDFilmCehennemi2.cs3",
-    "name": "HDFilmCehennemi2",
-    "fileHash": "ceb863f961de13cfca6487714bbafe61a4bbefb66002e3f3af59088f625bb544"
+    "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/HDFilmCehennemi.cs3",
+    "name": "HDFilmCehennemi",
+    "fileHash": "sha256-041d3263e51c6a6fcd3298d955961adfce8cb542e728fefdae5359887a17d78c"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hdfilmdelisi.one/&size=128",

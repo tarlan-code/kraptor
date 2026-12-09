@@ -35,13 +35,47 @@ jobs:
       - name: Eski Derlemeleri Temizle
         run: rm $GITHUB_WORKSPACE/builds/*.cs3 || true
 
-      # Bu repoda eklentilerin kaynak kodu yok; master'daki hazır .cs3 dosyaları
+      # Eklentilerin çoğunun kaynak kodu yok; master'daki hazır .cs3 dosyaları
       # ve plugins.json olduğu gibi builds dalına kopyalanır.
       - name: Hazır Eklentileri Kopyala
         run: |
           cd $GITHUB_WORKSPACE/src
           cp *.cs3 $GITHUB_WORKSPACE/builds
           cp plugins.json $GITHUB_WORKSPACE/builds
+
+      # Kaynak kodu repoda olan eklentiler (ör. HDFilmDelisi/) derlenir; çıkan .cs3
+      # hazır dosyanın üzerine yazılır ve plugins.json kaydı güncellenir.
+      - name: JDK 17 Ayarla
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Android SDK Ayarla
+        uses: android-actions/setup-android@v3
+        with:
+          packages: "platform-tools platforms;android-35"
+
+      - name: Kaynaktan Eklentileri Derle
+        run: |
+          cd $GITHUB_WORKSPACE/src
+          chmod +x gradlew
+          set -o pipefail
+          ./gradlew make --stacktrace 2>&1 | tee $GITHUB_WORKSPACE/derleme.log
+          ls */build/*.cs3
+          cp */build/*.cs3 $GITHUB_WORKSPACE/builds/
+          python3 .github/scripts/katalog_guncelle.py $GITHUB_WORKSPACE/builds */build/*.cs3
+
+      # Derleme hatası olursa log, okunabilmesi için derleme-log dalına yazılır.
+      - name: Derleme Logunu Yayımla
+        if: failure()
+        run: |
+          mkdir -p $GITHUB_WORKSPACE/logdal && cd $GITHUB_WORKSPACE/logdal
+          git init -q && git checkout -q -b derleme-log
+          cp $GITHUB_WORKSPACE/derleme.log . 2>/dev/null || echo "log yok" > derleme.log
+          git config user.email "actions@github.com" && git config user.name "GitHub Actions"
+          git add derleme.log && git commit -q -m "Derleme logu $GITHUB_SHA"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" derleme-log
 
       - name: Derlemeleri Yükle
         run: |

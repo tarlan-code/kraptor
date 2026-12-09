@@ -994,7 +994,7 @@
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hdfilmdelisi.one/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 74580,
+    "fileSize": 76759,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1008,7 +1008,7 @@
     "description": "En yeni ve popüler filmleri Türkçe dublaj ve altyazı seçenekleriyle Full HD kalitede izleyin. Binlerce film tek tıkla sizlerle!",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/HDFilmDelisi.cs3",
     "name": "HDFilmDelisi",
-    "fileHash": "sha256-e3e263947ef12a672077dd853b9681149ef8dd0e9b6481d3b10926e7b15c441d"
+    "fileHash": "sha256-5faa871c4c8b902209d60ad8628f7b880b57d0c97edf8b838"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hintdizi.com&size=128",

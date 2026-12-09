@@ -13,7 +13,8 @@ on:
 
 jobs:
   DomainKontrol:
-    runs-on: ubuntu-latest
+    # ubuntu-latest artık 26.04; actions/setup-python orada eski 3.11 sürümlerini bulamıyor
+    runs-on: ubuntu-24.04
     #runs-on: self-hosted
 
     env:
@@ -29,10 +30,10 @@ jobs:
       - name : Depo Kontrolü
         uses : actions/checkout@v4
 
-      - name : Python 3.11.8 Yükle
+      - name : Python 3.11 Yükle
         uses : actions/setup-python@v5
         with :
-          python-version: 3.11.8
+          python-version: "3.11"
 
       - name : Python Sürümünü Göster
         run  : python -c "import sys; print(sys.version)"

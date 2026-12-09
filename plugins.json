@@ -25,7 +25,7 @@
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animely.net/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 22299,
+    "fileSize": 22073,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -37,17 +37,18 @@
       "AnimeMovie",
       "OVA"
     ],
-    "version": 5,
+    "version": 6,
     "internalName": "AnimeElysium",
     "description": "AnimeElysium ile en sevdiğiniz animeleri Türkçe altyazılı olarak HD kalitede izleyin. Güncel sezon animeleri, klasikler ve çok daha fazlası. Hemen ücretsiz hesap oluşturun ve anime dünyasına katılın. Binlerce bölüm anime içeriğiyle sizleri bekliyor!",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/AnimeElysium.cs3",
-    "name": "AnimeElysium"
+    "name": "AnimeElysium",
+    "fileHash": "sha256-212704ba77957bdcc48c1a9dd4ad816b35a0900f0ebe2be48a02955388331afa"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.animeizlesene.com&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 26390,
+    "fileSize": 26151,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -57,17 +58,18 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 22,
+    "version": 23,
     "internalName": "AnimeIzlesene",
     "description": "Sade tasarıma sahip, yüksek kaliteli anime izleme sitesi. En sevdiğiniz anime serilerini, kesintisiz bir şekilde izleyebilirsiniz. Geniş arşivimiz sayesinde, her zaman yeni çıkan animeleri ve eski klasikleri keşfedebilirsiniz.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/AnimeIzlesene.cs3",
-    "name": "AnimeIzlesene"
+    "name": "AnimeIzlesene",
+    "fileHash": "sha256-6b96e36c7bd2ead1d1e26486a157d9d22666ce49c1aba7e0b59214e3915b270d"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animeler.pw/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 45947,
+    "fileSize": 45290,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -78,18 +80,18 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 38,
+    "version": 39,
     "internalName": "Animeler",
     "description": "HD kalitesinde ücretsiz anime izle! Animeler.me, en yeni ve popüler anime serilerini Türkçe altyazılı ve dublajlı olarak sunar. Favori animelerini hemen keşfet!",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/Animeler.cs3",
     "name": "Animeler",
-    "fileHash": "sha256-a4fb8096aa5b1f53179c38e4769190eb986f48d3cc0e21d72139004d0f0bab3f"
+    "fileHash": "sha256-f4b73dd0b0fe70956d8bcca59fb2533880ed6f6365be25b358ed2045fbf68922"
   },
   {
     "iconUrl": "https://anizium.co/assets/images/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 70615,
+    "fileSize": 70043,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -100,18 +102,18 @@
       "AnimeMovie",
       "Anime"
     ],
-    "version": 22,
+    "version": 23,
     "internalName": "Anizium",
     "description": "Anizium ile dünyada ilk ve tek 4K Türkçe dublaj platformunda anime keyfini yaşa. En yeni animeleri İngilizce altyazı ve dublaj seçenekleriyle 1080p ve 4K kalitesinde HD izle.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/Anizium.cs3",
     "name": "Anizium",
-    "fileHash": "sha256-47c137b39b8d47ed7bd2cf364cabb4461fe11241e6367bf3972bdc5e77434123"
+    "fileHash": "sha256-074d87bf48a24fbdbc7e1db294ec5b4506b7aa6307f7eff5afbba585cbd3e099"
   },
   {
     "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQLGJxL_3l-lZofrxkC-vpKFzHzyKW-Z0lYg&s",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 48880,
+    "fileSize": 48406,
     "status": 0,
     "language": "tr",
     "authors": [
@@ -120,17 +122,18 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 44,
+    "version": 45,
     "internalName": "Anizm",
     "description": "Türkçe Altyazılı Anime İzle.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/Anizm.cs3",
-    "name": "Anizm"
+    "name": "Anizm",
+    "fileHash": "sha256-9b8fd88e06487dc589f0c2aa0d1a7cec7201f1a657d0351e1ab9eadf589833ca"
   },
   {
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://asyaanimeleri.top/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 28074,
+    "fileSize": 27860,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -139,18 +142,18 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 21,
+    "version": 22,
     "internalName": "AsyaAnimeleri",
     "description": "Asya Animeleri – Anime izle | Donghua izle | Animeler | Donghuantr | Türkanime | Donghua Anime, Türkçe Altyazılı Anime izle , Türkçe Anime, animeizle.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/AsyaAnimeleri.cs3",
     "name": "AsyaAnimeleri",
-    "fileHash": "sha256-b3f79532a5c0b35d109e5d5bdbb4f2bc37ad50e8928b5b40f5dcde3a0744df0f"
+    "fileHash": "sha256-23c871aa3cbb1a3526fd03f28ed77e70037fc4fcf62d5d1d7f26ae767526af14"
   },
   {
     "iconUrl": "https://asyafanatiklerim.com/wp-content/uploads/2018/08/md_5aaeb1de75bea.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 21900,
+    "fileSize": 21743,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -160,18 +163,18 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 20,
+    "version": 21,
     "internalName": "AsyaFanatiklerim",
     "description": "Asya Fanatikleri, asya dizilerini izleme imkanı sunar. Kore dizileri izle, asyafanatikleri kore dizileri, tayvan dizileri izle, çin dizileri izle, anime izle.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/AsyaFanatiklerim.cs3",
     "name": "AsyaFanatiklerim",
-    "fileHash": "sha256-f2bec5071233fd03d31e9046bd7f4dbe8762c431bf5d483076cd49bfd5076e5b"
+    "fileHash": "sha256-1ab656b4939ec5dd7674a6e5c0ffeb8fb7c2acf1e6332695c3ea5f68cc04f57b"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://asyafilmizlesene.org&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 15161,
+    "fileSize": 14970,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -180,11 +183,12 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 5,
+    "version": 6,
     "internalName": "AsyaFilmIzlesene",
     "description": "Hint filmleri, Hint filmleri izle, Asya filmleri izle, Kore filmleri izle, HD izle, Full izle, 1080p izle, online izle, Tek parça izle.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/AsyaFilmIzlesene.cs3",
-    "name": "AsyaFilmIzlesene"
+    "name": "AsyaFilmIzlesene",
+    "fileHash": "sha256-c1c8f0aba093b8ad8ba34e530025d87ffebf11fd618d7f639a2f11af4eb5ee02"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=32&domain=www.asyaking.pro",
@@ -210,7 +214,7 @@
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://asyaminik.com/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 20573,
+    "fileSize": 20391,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -219,18 +223,18 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 14,
+    "version": 15,
     "internalName": "AsyaMinik",
     "description": "Asyaminik - En Güncel Asya Dizileri Burada!",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/AsyaMinik.cs3",
     "name": "AsyaMinik",
-    "fileHash": "sha256-4240bb11e038471461b2b6286fd40de81a1f65829296eade244122b37cc11161"
+    "fileHash": "sha256-d699f255eadabfeab581fd50055413f69a677de86ada761b7a485fa2dd5b54b9"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=asyawatch.com",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 61456,
+    "fileSize": 60981,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -239,12 +243,12 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 38,
+    "version": 39,
     "internalName": "AsyaWatch",
     "description": "Kore, Çin ve Japon dizilerini tek tıkla HD ve Türkçe altyazılı izle. En güncel Asya dizileri, unutulmaz Asya filmleri ve web dramalar seni bekliyor.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/AsyaWatch.cs3",
     "name": "AsyaWatch",
-    "fileHash": "sha256-75c09c7a2087ab0e1abcf2d2b55da86900b146b2273f1670cc73c6a8a2be8ffe"
+    "fileHash": "sha256-377f99f0dcb6d08ad4dbbd16b02e9a3224b2438257bc327e3d5b85385289683d"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.atv.com.tr&size=128",
@@ -269,7 +273,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=belgeselx.com",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 42446,
+    "fileSize": 41982,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -279,12 +283,12 @@
     "tvTypes": [
       "Documentary"
     ],
-    "version": 36,
+    "version": 37,
     "internalName": "BelgeselX",
     "description": "En yeni belgeseller, türkçe altyazılı yada dublaj olarak 1080p kalitesinde HD belgesel izle.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/BelgeselX.cs3",
     "name": "BelgeselX",
-    "fileHash": "sha256-cbf5629bc1e72752f55ae1121d9ff65811e5414045c5543e06017caf7e9570f9"
+    "fileHash": "sha256-a0b13c3bbb070973d2eda1846035c893fef6a893ae94ff8c129267b71b7d8e79"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.birasyadizi.com/&size=16",
@@ -309,7 +313,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cizgimax.online",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 40875,
+    "fileSize": 40468,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -319,18 +323,18 @@
     "tvTypes": [
       "Cartoon"
     ],
-    "version": 33,
+    "version": 34,
     "internalName": "CizgiMax",
     "description": "ÇizgiMax ile Çizgi Film izlemek artık daha kolay, donmadan full hd ve reklamsız bir sitedir, içerisinde 700 den fazla çizgi film olan, Bu site bu işi profesyonelce yapıyor.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/CizgiMax.cs3",
     "name": "CizgiMax",
-    "fileHash": "sha256-71a7d7866e295ee11c9dd7ae13fbea603dfba53e423b54d071c88f6a1c03d73d"
+    "fileHash": "sha256-ffa955ec441700d5e211018d60c1c74c8abf601c42cea8b06b0a91fd7cd36b97"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cizgivedizi.com",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 34840,
+    "fileSize": 34640,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -339,18 +343,18 @@
     "tvTypes": [
       "Cartoon"
     ],
-    "version": 44,
+    "version": 45,
     "internalName": "CizgiveDizi",
     "description": "Ücretsiz bir şekilde çizgi dizi, dizi, anime ve daha fazlasını eski-yeni demeden izleyebilirsiniz.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/CizgiveDizi.cs3",
     "name": "CizgiveDizi",
-    "fileHash": "sha256-9168b413efd28eb50dc10984242c80143f1d69dc646e26a8f2b56b4219411ce3"
+    "fileHash": "sha256-76be67363af43695df80213bb889ba129457bf42bfe53bd23031cd4b5ecebe44"
   },
   {
     "iconUrl": "https://www.ddizi.im/images/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 26820,
+    "fileSize": 26577,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -359,18 +363,18 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 14,
+    "version": 15,
     "internalName": "Ddizi",
     "description": "Ddizi, dizi izle, dizi seyret, yerli dizi izle, canlı dizi, türk dizi izle, dizi izle full, diziizle, eski diziler.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/Ddizi.cs3",
     "name": "Ddizi",
-    "fileHash": "sha256-ada64b4eb65f586f3c42b1f17faa2d36dae555f0c0e6a78b52866e5da804be20"
+    "fileHash": "sha256-6034a1fc6dd1ea208a43b2434d81690ec029a493379835f3816ae62fc0b51e30"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=diziasia.com",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 18145,
+    "fileSize": 17979,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -379,18 +383,18 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 15,
+    "version": 16,
     "internalName": "DiziAsia",
     "description": "DiziAsia - Asya Dizileri İzle",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziAsia.cs3",
     "name": "DiziAsia",
-    "fileHash": "sha256-3941f367bb0e5dd4d54363b6cdeb17e561f3caf6134ab523b18266133223a0a9"
+    "fileHash": "sha256-f16ff3ca6bd2c10f701df8c35e4d853bbc75de2d22864e214ab12c57e6078049"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.diziasya.com&size=32",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 34038,
+    "fileSize": 33797,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -399,18 +403,18 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 21,
+    "version": 22,
     "internalName": "DiziAsya",
     "description": "Asya'nın en iyi Çin ve Kore dizilerini ve filmlerini keşfedin! Romantizm, dram, aksiyon... Diziasya ile Asya kültürüne hemen adım atın!",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziAsya.cs3",
     "name": "DiziAsya",
-    "fileHash": "sha256-a304b53030f98a0ff515392973cf015d9d56e260182f7dd45f1f1c3f6fd9e2c0"
+    "fileHash": "sha256-b36af85dc8a092a772feb13cfa78e3dd17b76a7bf2a3878a6e9a0d81e8994340"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.dizibox.de&size=16",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 34702,
+    "fileSize": 34499,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -421,12 +425,12 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 35,
+    "version": 36,
     "internalName": "DiziBox",
     "description": "Yabancı Dizi izle, Tüm yabancı dizilerin yeni ve eski sezonlarını full hd izleyebileceğiniz elit site.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziBox.cs3",
     "name": "DiziBox",
-    "fileHash": "sha256-7fed4461c5dd95fceb3aa6aac6741b606a0e8e7b9edbc08ab133543536ffe193"
+    "fileHash": "sha256-cba199874d98fa4d997d192567ac8f764103cb496b0a56d422886b57569c55d9"
   },
   {
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://dizican.tv&size=128",
@@ -452,7 +456,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dizigom1.co",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 32204,
+    "fileSize": 32106,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -463,17 +467,18 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 31,
+    "version": 32,
     "internalName": "DiziGom",
     "description": "Türkçe altyazılı yabancı dizi izle, Tüm yabancı, kore, netflix dizilerin yeni ve eski sezonlarını orijinal dilinde dizigom1 alt yazılı film izleyebilir, sadece türkçe altyazılı en iyi yabancı diziler ve filmler hakkında yorum yapabilirsiniz.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziGom.cs3",
-    "name": "DiziGom"
+    "name": "DiziGom",
+    "fileHash": "sha256-dfc8c7454abab2f0c110a86e392e95ceace15a3599163bf40343e622e2ec22ce"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://dizikorea.pw&size=16",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 55107,
+    "fileSize": 53889,
     "status": 0,
     "language": "tr",
     "authors": [
@@ -483,18 +488,18 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 30,
+    "version": 31,
     "internalName": "DiziKorea",
     "description": "Kore Dizileri izle, Dizikorea size en yeni ve güncel romantik komedi, okul tarzında ki Kore Asya Dizilerini Full HD Türkçe Altyazılı izleme şansı verir.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziKorea.cs3",
     "name": "DiziKorea",
-    "fileHash": "sha256-75c142c88e8b13b095d2c089a97769d57441d8508d8bb8df3e8bd4a1f2a45259"
+    "fileHash": "sha256-34f97fa76e8380fc8a2b0ca45ffcf40c5817ffb813a8fa283e5f2739ee547ead"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=dizi18.life",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 72416,
+    "fileSize": 72064,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -506,18 +511,18 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 54,
+    "version": 55,
     "internalName": "DiziLife",
     "description": "Dizilife yabancı dizi ve film izlemek için tasarlanmış bir platformdur. Tüm dünyadan yerli/yabancı bütün dizileri ve filmleri ücretsiz ve donmadan izleyebilirsiniz.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziLife.cs3",
     "name": "DiziLife",
-    "fileHash": "sha256-bfb0bb899e0b0491e9130e4297935ae0cbe8aa1207a03ad352584f43d6b01446"
+    "fileHash": "sha256-00e58c5d3ce87381c0bf9f7be94f14816bb28dcf4047d28f1e838b5d09df35cc"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=https://dizilla.to",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 141203,
+    "fileSize": 139244,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -527,18 +532,18 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 103,
+    "version": 104,
     "internalName": "Dizilla",
     "description": "1080p yabancı dizi izle. Türkçe altyazılı veya dublaj seçenekleriyle 1080p çözünürlükte yabancı dizilere anında ulaş. Popüler dizileri kesintisiz izle.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/Dizilla.cs3",
     "name": "Dizilla",
-    "fileHash": "sha256-77e1c33b902ec1d83b10d8766e07f262c6ca0e55c443ba63a75e9b5a590b5888"
+    "fileHash": "sha256-b1917db34618669e1db93b884cfa8b70bfc9bb56f33dd8dfbb692d8301719b16"
   },
   {
     "iconUrl": "https://dizimag.mom/uploads/logo/original/logo-5063.webp",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 34235,
+    "fileSize": 34037,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -547,17 +552,18 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 43,
+    "version": 44,
     "internalName": "DiziMag",
     "description": "En son çıkan yabancı dizi ve filmleri DiziMag farkıyla full hd 1080p kalitede izle. Dizimag Geniş ve güncel arşiviyle dizi ve filmlerin tadını çıkartın.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziMag.cs3",
-    "name": "DiziMag"
+    "name": "DiziMag",
+    "fileHash": "sha256-20dcbb914ebb9cbea11f39fc823b56a6ec0349a967e9b578a2d79344c4bfbdb8"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.dizimom.mom&size=32",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 44861,
+    "fileSize": 44381,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -566,18 +572,18 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 57,
+    "version": 58,
     "internalName": "DiziMom",
     "description": "Binlerce yerli yabancı dizi arşivi, tüm sezonlar, kesintisiz bölümler. Sadece dizi izle, Dizimom heryerde seninle!",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziMom.cs3",
     "name": "DiziMom",
-    "fileHash": "sha256-c351b188399903bc190afe23b43f1fb5dd2aab1eeec881c1915717cf9c01eaa5"
+    "fileHash": "sha256-5f702696825c4ce29f2609747a83d20197f992a0df09b204e4804c9f96ae03e9"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizipal1206.com&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 30798,
+    "fileSize": 30722,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -588,18 +594,18 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 85,
+    "version": 86,
     "internalName": "DiziPal",
     "description": "En yeni dizileri güvenli ve hızlı şekilde sunar.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziPal.cs3",
     "name": "DiziPal",
-    "fileHash": "sha256-90e66fbc05eb015386bf93c078929dd8e7d3a3bbe0bf12b56175bff64a92fe7f"
+    "fileHash": "sha256-a09e5ec59e06fd0e64e326b8196e4640b3c020c8c84e6a6da0766d9f714c4ce8"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizipal932.com&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 92508,
+    "fileSize": 91668,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -610,11 +616,12 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 80,
+    "version": 81,
     "internalName": "DiziPalOrijinal",
     "description": "DiziPal Orijinal.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziPalOrijinal.cs3",
-    "name": "DiziPalOrijinal"
+    "name": "DiziPalOrijinal",
+    "fileHash": "sha256-15d17fad2f0bacd82dd8edad0f1b0ef7973d41a6754a0e70dfaedb3b72a21931"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://dizist.live/&size=128",
@@ -639,7 +646,7 @@
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://diziwatch.tv&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 26891,
+    "fileSize": 26665,
     "status": 0,
     "language": "tr",
     "authors": [
@@ -649,17 +656,18 @@
       "TvSeries",
       "Anime"
     ],
-    "version": 9,
+    "version": 10,
     "internalName": "DiziWatch",
     "description": "Yabancı dizi izle, anime izle, en popüler yabancı dizileri ve animeleri ücretsiz olarak diziwatch.tv'de izleyin.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziWatch.cs3",
-    "name": "DiziWatch"
+    "name": "DiziWatch",
+    "fileHash": "sha256-c8391661940684736a647626db6f4b57df805d9a0b1a6d337b042c4e4a8d785c"
   },
   {
     "iconUrl": "https://i.imgur.com/zQYsL6Z.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 28848,
+    "fileSize": 28686,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -669,18 +677,18 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 71,
+    "version": 72,
     "internalName": "DiziYo",
     "description": "Diziyo ile Yabancı Dizi, Film, Anime, Çizgi-Film izle.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziYo.cs3",
     "name": "DiziYo",
-    "fileHash": "sha256-6717e2b43060376e41a6559c987446aab24a138c7d2b2d972064abfcd6d3a744"
+    "fileHash": "sha256-ea988a6b07d595cfed0a6ae16b8a7b789c84b3682ef4c6097451e50fa73624d2"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=www.diziyou.co",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 47190,
+    "fileSize": 46921,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -689,12 +697,12 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 46,
+    "version": 47,
     "internalName": "DiziYou",
     "description": "Diziyou en kaliteli Türkçe dublaj ve altyazılı yabancı dizi izleme sitesidir. Güncel ve efsanevi dizileri 1080p Full HD kalitede izlemek için hemen tıkla!",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/DiziYou.cs3",
     "name": "DiziYou",
-    "fileHash": "sha256-fed5934e6c1c2c641e9d8ef9587e5351f7fc96067499f71905496a1ba62b9a27"
+    "fileHash": "sha256-49d85eb1924b2126255a8e333d254a15e11755aeea44ffdc4195674abc8c8c00"
   },
   {
     "iconUrl": "https://www.dmax.com.tr/favicon.ico",
@@ -719,7 +727,7 @@
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://filmekseni.net/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 62537,
+    "fileSize": 62249,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -729,18 +737,18 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 47,
+    "version": 48,
     "internalName": "FilmEkseni",
     "description": "Film Ekseni ⚡ Vizyonda ki, en güncel ve en yeni filmleri full hd kalitesinde türkçe dublaj ve altyazı seçenekleriyle 1080p olarak izleyebileceğiniz adresiniz.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/FilmEkseni.cs3",
     "name": "FilmEkseni",
-    "fileHash": "sha256-28acc85ab15a8093902d51b5ed606648299dfd0922160e1c3203ed24fbd303b1"
+    "fileHash": "sha256-31c632db052484982ccd0ae2ddabfc1fcca9f1bb48eb0c8a1056a0e42f8319b4"
   },
   {
     "iconUrl": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbK_Pe3vpG-yUVt1NvckDpaD6COLDitImrBUnHfAVA4fawhijE",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 53467,
+    "fileSize": 53077,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -750,12 +758,12 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 40,
+    "version": 41,
     "internalName": "FilmHane",
     "description": "Son çıkan en yeni filmleri türkçe dublaj ve türkçe altyazılı dil seçenekleriyle Full HD (1080p) kalitelerinde film izle.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/FilmHane.cs3",
     "name": "FilmHane",
-    "fileHash": "sha256-289aa43ce9182b5b9b1536cf88087af7cca458f2669d65eb7d96b198c784237b"
+    "fileHash": "sha256-3007cf5ebf1fb366abb761e411f3e7bc13e9dbb182b1e0ecc63bb78f68fa8532"
   },
   {
     "iconUrl": "https://filmizle.cx/favicon.ico",
@@ -820,7 +828,7 @@
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.filmmodu.one/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 23089,
+    "fileSize": 22981,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -829,18 +837,18 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 39,
+    "version": 40,
     "internalName": "FilmModu",
     "description": "Film modun geldiyse yüksek kalitede en yeni filmleri izle, 1080p izleyebileceğiniz reklamsiz film sitesi.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/FilmModu.cs3",
     "name": "FilmModu",
-    "fileHash": "sha256-1c34d7c8284fbde7735ff1afbdbcf0eef663cff064c1e33ab2060437f8be7b29"
+    "fileHash": "sha256-5ebb10dd706594b176048a92e53d64982c183c2ef045330f391c77c0ad83745d"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://filmzal.me/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 31350,
+    "fileSize": 31240,
     "status": 1,
     "language": "az",
     "authors": [
@@ -849,18 +857,18 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 12,
+    "version": 13,
     "internalName": "Filmzal",
     "description": "Filmzal: HD Film izle, Tv-Seriallar - HD Film izle, Azerbaycanca Dublaj film izle, Türkçe Dublaj Film İzle",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/Filmzal.cs3",
     "name": "Filmzal",
-    "fileHash": "sha256-3c7ba518ae98a84795d8f728ce80dec7277896cc45b9a1ee71c36aec65593eb7"
+    "fileHash": "sha256-47def1af8e5f97c656678a41a30a5f77214ce37a643608c1883efd0c9fbcc69e"
   },
   {
     "iconUrl": "https://img.flixhq.to/xxrz/400x400/100/ab/5f/ab5f0e1996cc5b71919e10e910ad593e/ab5f0e1996cc5b71919e10e910ad593e.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 52857,
+    "fileSize": 52210,
     "status": 0,
     "language": "en",
     "authors": [
@@ -870,11 +878,12 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 7,
+    "version": 8,
     "internalName": "FlixHQ",
     "description": "Watch Free Movies and Series online - Very fast streaming - No Registration Required - Click NOW",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/FlixHQ.cs3",
-    "name": "FlixHQ"
+    "name": "FlixHQ",
+    "fileHash": "sha256-ef0adcc3d5b0df204b3afd7d458213f6e62acebb1905e71025d06647f66b53ef"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=fullhdfilmizlesene.now",
@@ -902,7 +911,7 @@
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://fullhdizle.one/&size=48",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 18127,
+    "fileSize": 17894,
     "status": 0,
     "language": "tr",
     "authors": [
@@ -911,17 +920,18 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 12,
+    "version": 13,
     "internalName": "FullHDIzle",
     "description": "Film izle online platformunda, Full hd film izleme ayrıcalığını yaşayın. Türkçe Dublaj ve altyazılı filmleri kayıt derdi olmadan 720p veya 1080p izleyin.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/FullHDIzle.cs3",
-    "name": "FullHDIzle"
+    "name": "FullHDIzle",
+    "fileHash": "sha256-921a61e8c54cbdafb27b7ea8e7d69366bc9f07c283599693f0b0728932526761"
   },
   {
     "iconUrl": "https://www.giniko.com/images/favicon.ico",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 16360,
+    "fileSize": 16206,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -930,12 +940,12 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 14,
+    "version": 15,
     "internalName": "GinikoCanli",
     "description": "Vpn Gerekli! Dünyanın tüm ülkelerinden ücretsiz çevrimiçi TV.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/GinikoCanli.cs3",
     "name": "GinikoCanli",
-    "fileHash": "sha256-6f2d0b61d7e7344b8b4b77dd31194676afaa02078676e33f40b5e9cb8e4daea8"
+    "fileHash": "sha256-00a30daa83ac3971a234543f0526bfa841be0e01dfd14aa2f6cfb15ef52d0ae2"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=http://hdfilmcehennemi.nl",
@@ -984,7 +994,7 @@
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hdfilmdelisi.one/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 77598,
+    "fileSize": 76870,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -993,18 +1003,18 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 15,
+    "version": 16,
     "internalName": "HDFilmDelisi",
     "description": "En yeni ve popüler filmleri Türkçe dublaj ve altyazı seçenekleriyle Full HD kalitede izleyin. Binlerce film tek tıkla sizlerle!",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/HDFilmDelisi.cs3",
     "name": "HDFilmDelisi",
-    "fileHash": "sha256-b444c3f342f5f06e1f6dbff4acfc25f0518aed99bed5decf260c5733f141d28b"
+    "fileHash": "sha256-65507f170651b5b568f43723de39f28acaf26f598c752880b57d0c97edf8b838"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hintdizi.com&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 18762,
+    "fileSize": 18558,
     "status": 0,
     "language": "tr",
     "authors": [
@@ -1013,11 +1023,12 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 12,
+    "version": 13,
     "internalName": "HintDizi",
     "description": "En sevilen Hint dizileri ve filmleri, güncel içerikler ve arşivlik yapımlar HintDizi.com'da! Dizi arşivimize göz atın ve favori yapımlarınızı kaçırmayın.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/HintDizi.cs3",
-    "name": "HintDizi"
+    "name": "HintDizi",
+    "fileHash": "sha256-16af363546dee2901c2a6efad7abd0fdd929c07b5613b6ed2379d864dca8a705"
   },
   {
     "iconUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3vCp6N1K4bECoYRQD-cisJF2_6V_Hk01ZhDmoPR2JuM8O5qr4MqrPO1munM9cRlleBBSK6odYhLtDBWv4E3vhPhynlmS5hVVtJZShHoGA5REQ8_3v8SIlccTEqzVQu2UJyNYQdJNrKIfWy66RQeT0D-CcmFCbHPz5023H6p2v5fv4NVloZ5Rqo_yGrIY/s320/iNat-Box-App.png",
@@ -1047,7 +1058,7 @@
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://jetfilmizle.de&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 61952,
+    "fileSize": 60876,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1057,18 +1068,18 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 60,
+    "version": 61,
     "internalName": "JetFilmizle",
     "description": "Binlerce Film İzleme Seçeneğiyle En İyi Film İzleme Sitesi",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/JetFilmizle.cs3",
     "name": "JetFilmizle",
-    "fileHash": "sha256-834376fc45083f40847fafc3ec7ad42305e12a3e74ec67545253fe356350898f"
+    "fileHash": "sha256-3ecfd19523c0e4f142b93b6cda0766647a0a1ae8d3518094be56c97eda2e2500"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kanald.com.tr/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 26236,
+    "fileSize": 25968,
     "status": 0,
     "language": "tr",
     "authors": [
@@ -1077,17 +1088,18 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "KanalD",
     "description": "KanalD.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/KanalD.cs3",
-    "name": "KanalD"
+    "name": "KanalD",
+    "fileHash": "sha256-092729cafd502617f9ba00c123e2659e872041e045d0a1008a4d74034728cc4f"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://kick.com&size=48",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 30373,
+    "fileSize": 30075,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1097,18 +1109,18 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 14,
+    "version": 15,
     "internalName": "KickTR",
     "description": "Kick, canlı yayın yapılan bir platformdur. Daha gevşek kuralları ve yayıncılara daha fazla kazanç sağlamasıyla bilinir. Platform, yayıncılardan sadece %5 kesinti yapar ve bu oran diğer yayın platformlarına göre en düşük kesintilerden biridir.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/KickTR.cs3",
     "name": "KickTR",
-    "fileHash": "sha256-bc76a6867fd81b20c983a4548dfad8fd92e0400626094e13a76495210e2cdceb"
+    "fileHash": "sha256-013d969405f16876e1633f1b1d8cbaa6abbc84e847f4172386050e3bf97f1ec8"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=www.koreanturk.com",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 20433,
+    "fileSize": 20274,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1117,17 +1129,18 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 16,
+    "version": 17,
     "internalName": "KoreanTurk",
     "description": "Güney Kore sevdalılarının vazgeçemediği ve Türkiye'nin en çok ziyaret edilen Güney Kore Portalı; Koreantürk'e hoşgeldiniz!",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/KoreanTurk.cs3",
-    "name": "KoreanTurk"
+    "name": "KoreanTurk",
+    "fileHash": "sha256-108b22d47ea79302759a57673dc904aadfc3390367be76ba3ee4fac791b9f705"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/refs/heads/master/.github/icons/logo/kraptorplus.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 425762,
+    "fileSize": 422295,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1143,18 +1156,18 @@
       "AsianDrama",
       "AnimeMovie"
     ],
-    "version": 70,
+    "version": 71,
     "internalName": "KraptorPlus",
     "description": "Kaliteli kaynakları ile birlikte KraptorPlus eklentisi, sizlere 4K kalitesine kadar yüksek kaliteli ve altyazılı film izleme zevkini sağlıyor.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/KraptorPlus.cs3",
     "name": "KraptorPlus",
-    "fileHash": "sha256-6024abe7f6000dff45e63898aceb5bc141d7c7e10b4535077d49a1d5d8ded747"
+    "fileHash": "sha256-c0afb855593f355975ae28897ad6889fcf5219227f02412182d0db6627560d70"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://kultfilmler.net&size=32",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 28917,
+    "fileSize": 28753,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1164,18 +1177,18 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 29,
+    "version": 30,
     "internalName": "KultFilmler",
     "description": "Kült Filmler özenle en iyi filmleri derler ve iyi bir altyazılı film izleme deneyimi sunmayı amaçlar",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/KultFilmler.cs3",
     "name": "KultFilmler",
-    "fileHash": "sha256-380438bf29e02fdd456f91af16bfc9b70ff43134dd6c82b2da44a6c8aa920801"
+    "fileHash": "sha256-d430c8cb418f5d5c3695a8396a645ccce99a7fce4491d21f00e2349e10e791bf"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/refs/heads/master/.github/icons/logo/mirrorverseicon.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 119508,
+    "fileSize": 118112,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1187,12 +1200,12 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 31,
+    "version": 32,
     "internalName": "MirrorVerse",
     "description": "Netflix, Disney+ ve Primevideo eklentileri tek bir eklentide kendisi bir eklenti degildir bu 3 eklentiyi kurar, tüm eklentilerde altyazı netflixde dublaj desteği var.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/MirrorVerse.cs3",
     "name": "MirrorVerse",
-    "fileHash": "sha256-71e39c936561e1d2b3074c510157eb077dc99e0ced6cc41cb9f24fd5f9808a4b"
+    "fileHash": "sha256-bd33463fa8e23d53ef941e6465dbc11770930afc61b23d36aa9f20e5ac097f2b"
   },
   {
     "iconUrl": "http://www.google.com/s2/favicons?domain=www.nowtv.com.tr",
@@ -1218,7 +1231,7 @@
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.onepacetr.net/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 25092,
+    "fileSize": 24882,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1227,18 +1240,18 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 10,
+    "version": 11,
     "internalName": "OnePaceTr",
     "description": "One Pace türkçe altyazılı izleme platformu.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/OnePaceTr.cs3",
     "name": "OnePaceTr",
-    "fileHash": "sha256-6d0966ad8ec790fb2c83399f5f873ef1ea85b74c87047095df94bc26582c4318"
+    "fileHash": "sha256-0ad7a3693a802b17715d7f6e6f69d201c95492fd25ad24141be71ac9830506ed"
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://openani.me/&size=24",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 67615,
+    "fileSize": 67173,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1249,18 +1262,18 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 25,
+    "version": 26,
     "internalName": "OpenAnime",
     "description": "Anime izleme deneyiminizi zenginleştiren, hızlı ve etkileyici özelliklerle donatılmış, şık bir tasarıma sahip anime platformu. Anime izleme deneyiminiz, kolaylaştırıldı.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/OpenAnime.cs3",
     "name": "OpenAnime",
-    "fileHash": "sha256-eed28bebf342b67d1d5ae9b870c73c9acd0b6fd7bac1ffb7ff46bce6aaabc1f5"
+    "fileHash": "sha256-12f0a981f8165de4458f3b95d0dbe479b614281398332573b6a69727fd488782"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://rarefilmm.com&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 29033,
+    "fileSize": 28767,
     "status": 1,
     "language": "en",
     "authors": [
@@ -1269,12 +1282,12 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 17,
+    "version": 18,
     "internalName": "RareFilmm",
     "description": "The Cave of Forgotten Films",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/RareFilmm.cs3",
     "name": "RareFilmm",
-    "fileHash": "sha256-2b0f23614e8afc8e9452080ed3b116573d1a2a47e3441a0c54f9098e66c50abd"
+    "fileHash": "sha256-3c0fa6538275eb5369539e9235c65f69987a72242ceeb9413f3c0c7f1e4ae0cb"
   },
   {
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://rectvapk.cc&size=128",
@@ -1304,7 +1317,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=roketdizi.co",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 58785,
+    "fileSize": 58002,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1314,17 +1327,18 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 39,
+    "version": 40,
     "internalName": "RoketDizi",
     "description": "Türkiye'nin en tatlış yabancı dizi izleme sitesi. Türkçe dublaj, altyazılı, eski ve yeni yabancı dizilerin yanı sıra kore (asya) dizileri izleyebilirsiniz.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/RoketDizi.cs3",
-    "name": "RoketDizi"
+    "name": "RoketDizi",
+    "fileHash": "sha256-84c16a27e052f35a8b661ef1fa76b2a560333e2225fcaf16e99f8bafddb1a857"
   },
   {
     "iconUrl": "https://seicode.net/favicon.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 34775,
+    "fileSize": 34468,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1334,18 +1348,18 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 21,
+    "version": 22,
     "internalName": "SeiCode",
     "description": "Seicode ile en yeni animeler keşfedin!",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/SeiCode.cs3",
     "name": "SeiCode",
-    "fileHash": "sha256-fd6e628fded1f8e2a92488ae26bc01e854e96c6c70437a8181777cc9ceb5c708"
+    "fileHash": "sha256-39da82066a2cef665f2adc8088877425c5cb973077fe9b69d631b5772b8822c3"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=selcukflix.com",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 64411,
+    "fileSize": 63911,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1355,18 +1369,18 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 47,
+    "version": 48,
     "internalName": "SelcukFlix",
     "description": "Selcukflix'te her türden en yeni ve en popüler dizi ve filmleri izlemenin keyfini çıkarın. Aksiyondan romantiğe, bilim kurgudan dramaya, geniş kütüphanemizde herkes için bir şey var.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/SelcukFlix.cs3",
     "name": "SelcukFlix",
-    "fileHash": "sha256-7787b122e534c6f8e89011de6049a8011de492e095195ba363def27b30609e3a"
+    "fileHash": "sha256-bdbde06b6d329c8a5bda90dac86d9b5f86f254270b1947456a2af8930dafec96"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.setfilmizle.uk/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 68303,
+    "fileSize": 67694,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1377,18 +1391,18 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 38,
+    "version": 39,
     "internalName": "SetFilmIzle",
     "description": "Setfilmizle sitemizde, donma yaşamadan Türkçe dublaj ve altyazılı filmleri ile dizileri muhteşem 1080p full HD kalitesinde izleyebilirsiniz.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/SetFilmIzle.cs3",
     "name": "SetFilmIzle",
-    "fileHash": "sha256-a76bfad44728993f9061ff45354fd481f9a2915bd2dab487fd31aab899187e58"
+    "fileHash": "sha256-a5b347091ab712b39ac9cfdf495ddec36692d770409d1e0c9407e928851f6cc5"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=sezonlukdizi6.com",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 88772,
+    "fileSize": 87721,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1398,12 +1412,12 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 37,
+    "version": 38,
     "internalName": "SezonlukDizi",
     "description": "Güncel ve eski dizileri en iyi görüntü kalitesiyle bulabileceğiniz yabancı dizi izleme siteniz.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/SezonlukDizi.cs3",
     "name": "SezonlukDizi",
-    "fileHash": "sha256-72861b9fb497dfee0195a882c29207002145f81d2a1ff8c6950e354d539a6b92"
+    "fileHash": "sha256-d055eae714587f3b3e3c725ef6f6422389266263536b1cecb2c843a2e202b9d2"
   },
   {
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.showtv.com.tr&size=128",
@@ -1428,7 +1442,7 @@
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://sinefy3.com/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 23021,
+    "fileSize": 22870,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1438,17 +1452,18 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 20,
+    "version": 21,
     "internalName": "Sinefy",
     "description": "Yabancı film izle olarak vizyondaki en yeni yabancı filmleri türkçe dublaj ve altyazılı olarak en hızlı şekilde full hd olarak sizlere sunuyoruz.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/Sinefy.cs3",
-    "name": "Sinefy"
+    "name": "Sinefy",
+    "fileHash": "sha256-bcc5befc53b4b5ff28da38945e4efb8011385e7a3a7da0cc6db1fe824342e8a7"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=www.sinema.cx",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 20828,
+    "fileSize": 20641,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1457,12 +1472,12 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 33,
+    "version": 34,
     "internalName": "SinemaCX",
     "description": "Güncel ve en iyi yabancı filmleri yüksek görüntü kalitesinde, Türkçe dublaj ve altyazı seçenekleriyle filmleri full izleyin.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/SinemaCX.cs3",
     "name": "SinemaCX",
-    "fileHash": "sha256-d36969b22997bc264e10544b607a0527d9efd0dab96f555c9be6ef833117fa90"
+    "fileHash": "sha256-dc6c482adf49ed5b39463461dbd44e8ae5bc6cb628046bc0e0ec739ace2db419"
   },
   {
     "iconUrl": "https://play-lh.googleusercontent.com/brwGNmr7IjA_MKk_TTPs0va10hdKE_bD_a1lnKoiMuCayW98EHpRv55edA6aEoJlmwfX=w240-h480",
@@ -1493,7 +1508,7 @@
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://sinezy.fit&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 21309,
+    "fileSize": 21164,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1502,12 +1517,12 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 38,
+    "version": 39,
     "internalName": "Sinezy",
     "description": "Yerli ve yabancı film izle! Türkçe Dublaj ve Alt Yazılı Seçenekleriyle full hd film izlemek için En çok tercih edilen adres!",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/Sinezy.cs3",
     "name": "Sinezy",
-    "fileHash": "sha256-c0fd874b895605f77db1e94bc5b8953918376a15f93e9e1565095ffd3173bfed"
+    "fileHash": "sha256-7f2db49756f9368786703314f0446a462c513facabba542b4b3de2fafcc7e477"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.startv.com.tr&size=128",
@@ -1532,7 +1547,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=www.superfilmgeldi.biz",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 23349,
+    "fileSize": 23243,
     "status": 0,
     "language": "tr",
     "authors": [
@@ -1541,11 +1556,12 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 32,
+    "version": 33,
     "internalName": "SuperFilmGeldi",
     "description": "Hd film izliyerek arkadaşlarınızla ve sevdiklerinizle iyi bir vakit geçirmek istiyorsanız açın bir film eğlenmeye bakın. Bilim kurgu filmleri, aşk drama vahşet aşk romantik sıradışı korku filmlerini izle.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/SuperFilmGeldi.cs3",
-    "name": "SuperFilmGeldi"
+    "name": "SuperFilmGeldi",
+    "fileHash": "sha256-1753cf88b0016236aef52235b3a25de7cff137c171fae04d041716d49e413a51"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.teve2.com.tr/&size=128",
@@ -1608,7 +1624,7 @@
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tranimeizle.io/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 41177,
+    "fileSize": 40691,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1617,12 +1633,12 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 11,
+    "version": 12,
     "internalName": "TrAnimeIzle",
     "description": "Anime izle, Anime tv, birbirinden farklı ve güzel animeleri keyifle seyredebileceğiniz Türk anime severlerin en popüler türkçe anime izleme sitesidir.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/TrAnimeIzle.cs3",
     "name": "TrAnimeIzle",
-    "fileHash": "sha256-68f85490caaa6a23f5f09504c05698e76c0b780af6ef5db3d81d88eb3ee7e716"
+    "fileHash": "sha256-b50dc2628e148d77760ca7d496a3e352070d8ed43315e7591b077d4e2f72b96d"
   },
   {
     "iconUrl": "https://www.trdiziizle.vip/fawn.png",
@@ -1686,7 +1702,7 @@
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=http://www.turkanime.co&size=64",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 61213,
+    "fileSize": 60833,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1697,12 +1713,12 @@
       "Anime",
       "AnimeMovie"
     ],
-    "version": 30,
+    "version": 31,
     "internalName": "TurkAnime",
     "description": "Türk Anime TV - Türkiye'nin Online Anime izleme sitesi.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/TurkAnime.cs3",
     "name": "TurkAnime",
-    "fileHash": "sha256-3821c1a55e54fba240fa67965628e87bc140d3f6e6d68a5518c4ea56e44239c0"
+    "fileHash": "sha256-668ac11179232bf2973b86b95d51468e6a5599452e4a30ff96c42a1cae180790"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=www.tv8.com.tr",
@@ -1727,7 +1743,7 @@
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://tvdiziler.cc&size=16",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 30710,
+    "fileSize": 30630,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1736,18 +1752,18 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 14,
+    "version": 15,
     "internalName": "TvDiziler",
     "description": "Tv Diziler Ücretsiz yerli dizi izleme sitesi en popüler dizileri tek parça hd kalitesiyle ve reklamsız bedava olarak buradan tv dizileri izleyin.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/TvDiziler.cs3",
     "name": "TvDiziler",
-    "fileHash": "sha256-f5dd4a9b71e3dce9a0db7c7038468b80a7c740cfa7dc66792f741892778d18ec"
+    "fileHash": "sha256-489261c7266f0d57326f04f05eec4cafdff32b1cfdb2ac4229ec0b0df1178621"
   },
   {
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://ugurfilm3.xyz/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 35531,
+    "fileSize": 35243,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1757,18 +1773,18 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 34,
+    "version": 35,
     "internalName": "UgurFilm",
     "description": "Yabancı film izle, Türkçe dublaj ve Türkçe altyazılı film seçenekleriyle 720p ve 1080p HD kalitesinde film izle - Uğur Film full hd film izle.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/UgurFilm.cs3",
     "name": "UgurFilm",
-    "fileHash": "sha256-b806b708bf500c01dd124b8ab70d1f17009917c5f4a4aca72987fdc46d1feaf1"
+    "fileHash": "sha256-9dbb8671db0581a40dbf7516c02834b4a2a84b237b4b6f6116cdba27a57ecadf"
   },
   {
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://watch2movies.net/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 42273,
+    "fileSize": 41680,
     "status": 1,
     "language": "en",
     "authors": [
@@ -1777,17 +1793,18 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 6,
+    "version": 7,
     "internalName": "Watch2Movies",
     "description": "Watch2Movies is a Free Movies streaming site with zero ads. We let you watch movies online without having to register or paying, with over 10000 movies and TV-Series. You can also Download full movies from Watch2Movies and watch it later if you want.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/Watch2Movies.cs3",
-    "name": "Watch2Movies"
+    "name": "Watch2Movies",
+    "fileHash": "sha256-98e26b54f05e546c3fa218985a603b1c7a6aa6ec08e5368c8beea52ec02dd68a"
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://webdramaturkey.org/&size=40",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 57456,
+    "fileSize": 56952,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1798,18 +1815,18 @@
     "tvTypes": [
       "AsianDrama"
     ],
-    "version": 37,
+    "version": 38,
     "internalName": "WebDramaTurkey",
     "description": "Web Drama Turkey - Kore, Çin, Japon Dizileri, Filmleri ve Animeler",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/WebDramaTurkey.cs3",
     "name": "WebDramaTurkey",
-    "fileHash": "sha256-ca17951c24f8ef40f08181e3ebfe3b5748942196ce7acffe3f10cc6c4b5185a8"
+    "fileHash": "sha256-4629e39640c6a88ec6c1c4f98c69c53f956f5897d51fd17a3f6bcc953113fcdf"
   },
   {
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://webteizle1.xyz&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 81122,
+    "fileSize": 79951,
     "status": 0,
     "language": "tr",
     "authors": [
@@ -1819,18 +1836,18 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 53,
+    "version": 54,
     "internalName": "WebteIzle",
     "description": "Her türlü filmi ister dublaj ister altyazılı, en kaliteli bir şekilde izleyebileceğiniz arşivi en geniş gerçek film izleme siteniz.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/WebteIzle.cs3",
     "name": "WebteIzle",
-    "fileHash": "sha256-4d5a70aadeb3a9aabd07af6f22981c186acd34a1dd639cbe06bba4cb0ee1e5b1"
+    "fileHash": "sha256-14925d9e8576aaf72dcade7bba85603899b669c2900aed59d0412affc1f96551"
   },
   {
     "iconUrl": "https://t0.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://yabancidizi.so/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 39597,
+    "fileSize": 39199,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1839,18 +1856,18 @@
     "tvTypes": [
       "TvSeries"
     ],
-    "version": 16,
+    "version": 17,
     "internalName": "YabanciDizi",
     "description": "Son çıkan yabancı dizi ve filmleri yabancidizi' de izle. En yeni yabancı film ve diziler, türkçe altyazılı yada dublaj olarak 1080p kalitesinde hd izle.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/YabanciDizi.cs3",
     "name": "YabanciDizi",
-    "fileHash": "sha256-7e7addd3bd1dea58928da5c2f3c9abb0e84f401b076272942ceae1b110eaab14"
+    "fileHash": "sha256-9fdf67ad349771da84b90cc1351a241fb4391c2b4a169feabc09015e13ec74a3"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.yenikaynak.com/&size=16",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 21423,
+    "fileSize": 21214,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1860,18 +1877,18 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 8,
+    "version": 9,
     "internalName": "YeniKaynak",
     "description": "İran Sinemasının Yeni Adresi - İran Filmleri, İran Dizileri, İslami Filmler, Dini Filmler, Dini Sinema, İslami Diziler,...",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/YeniKaynak.cs3",
     "name": "YeniKaynak",
-    "fileHash": "sha256-c651cce0ff51551116bced370e8ed3bb0fb48b3f67692cbaaf52c2a1bc3906f0"
+    "fileHash": "sha256-0304ed9fcc6e15f660673ded619e42bd217cf60ba4ea6fc2c1da4af20a1b3feb"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=yeniwatch.net.tr",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 19194,
+    "fileSize": 19008,
     "status": 0,
     "language": "tr",
     "authors": [
@@ -1880,11 +1897,12 @@
     "tvTypes": [
       "Anime"
     ],
-    "version": 12,
+    "version": 13,
     "internalName": "YeniWatch",
     "description": "Yeni diziwatch yani Yeniwatch. Yabancı dizi izle, anime izle, en popüler yabancı dizileri ve animeleri ücretsiz olarak yeniwatch.net.tr'te izleyin.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/YeniWatch.cs3",
-    "name": "YeniWatch"
+    "name": "YeniWatch",
+    "fileHash": "sha256-1176289dca9701b20dff467c38857807537e27b7116db00dd865ecb194316943"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://yesilcamtv.com.tr&size=64",
@@ -1936,7 +1954,7 @@
     "jarFileSize": 215075,
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 83308,
+    "fileSize": 82553,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -1947,12 +1965,12 @@
     "tvTypes": [
       "Torrent"
     ],
-    "version": 37,
+    "version": 38,
     "internalName": "YTS",
     "jarUrl": "https://raw.githubusercontent.com/Kraptor123/kraptoranime/builds/YTS.jar",
     "description": "YTS Filmleri 4K Desteği Otomatik altyazı ve film açıklaması (Torrent)",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/YTS.cs3",
     "name": "YTS",
-    "fileHash": "sha256-8bc167564ca4002f0d463680f731f42f230b490167e8a6ee849cfce35bdde1ec"
+    "fileHash": "sha256-519bcf7258dbe661966344aaba4836e9204f1f4f00554726a18f8896e52b3a8e"
   }
 ]

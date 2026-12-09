@@ -941,7 +941,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=128&domain=http://hdfilmcehennemi.nl",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 31662,
+    "fileSize": 77227,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -951,12 +951,12 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 103,
+    "version": 104,
     "internalName": "HDFilmCehennemi",
     "description": "HDFilmCehennemi - Türkiye'nin en hızlı hd film izleme sitesi. Tek ve gerçek HDFilmCehennemi sitesi.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/HDFilmCehennemi.cs3",
     "name": "HDFilmCehennemi",
-    "fileHash": "sha256-fa2af3be7acf7ef7d2eef54864274dd77858730024eea21d5ef3469d46eb3a92"
+    "fileHash": "sha256-b463f9dbc8d38901c17e517a41cf3bdb2a8309760de05739bffdea5d2142629e"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hdfilmdelisi.one/&size=128",

@@ -8,6 +8,7 @@ import com.lagradost.cloudstream3.LoadResponse.Companion.addActors
 import com.lagradost.cloudstream3.LoadResponse.Companion.addTrailer
 import com.lagradost.cloudstream3.MainAPI
 import com.lagradost.cloudstream3.MainPageRequest
+import com.lagradost.cloudstream3.Score
 import com.lagradost.cloudstream3.SearchResponse
 import com.lagradost.cloudstream3.SubtitleFile
 import com.lagradost.cloudstream3.TvType
@@ -148,6 +149,7 @@ class HDFilmDelisi : MainAPI() {
             .find(document.html().replace("\\\"", "\""))
             ?.groupValues?.get(1)
         val trailer = trailerId?.let { "https://www.youtube.com/watch?v=$it" }
+        val imdbScore = parseImdbScore(document)
 
         if (isSeries) {
             val episodeRegex = Regex("/sezon-(\\d+)/bolum-(\\d+)")
@@ -172,6 +174,7 @@ class HDFilmDelisi : MainAPI() {
                 this.plot = plot
                 this.year = year
                 this.tags = tags
+                this.score = Score.from10(imdbScore)
                 addActors(actors)
                 addTrailer(trailer)
             }
@@ -183,6 +186,7 @@ class HDFilmDelisi : MainAPI() {
             this.year = year
             this.tags = tags
             this.duration = duration
+            this.score = Score.from10(imdbScore)
             addActors(actors)
             addTrailer(trailer)
         }
@@ -219,6 +223,13 @@ class HDFilmDelisi : MainAPI() {
         isTextual -> asText().split(",").map { it.trim() }.filter { it.isNotBlank() }
         else -> emptyList()
     }
+
+    // Sayfadaki "★ 6.5 IMDb" rozetinden IMDb puanı (0-10 arası ilk değer).
+    private fun parseImdbScore(document: Document): Double? =
+        Regex("(\\d{1,2}(?:[.,]\\d{1,2})?)\\s*IMDb")
+            .findAll(document.body().text())
+            .mapNotNull { it.groupValues[1].replace(',', '.').toDoubleOrNull() }
+            .firstOrNull { it > 0.0 && it <= 10.0 }
 
     // "PT122M" / "PT1H2M" -> dakika
     private fun parseMinutes(iso: String): Int? {

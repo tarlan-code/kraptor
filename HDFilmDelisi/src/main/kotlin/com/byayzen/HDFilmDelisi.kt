@@ -25,6 +25,7 @@ import com.lagradost.cloudstream3.utils.ExtractorLink
 import org.jsoup.Jsoup
 import org.jsoup.nodes.Document
 import org.jsoup.nodes.Element
+import java.net.URLEncoder
 
 /**
  * hdfilmdelisi1.com için ana sayfa, kategori, film ve dizi detayı.
@@ -41,11 +42,20 @@ class HDFilmDelisi : MainAPI() {
     override var name = "HDFilmDelisi"
     override val hasMainPage = true
     override var lang = "tr"
-    override val hasQuickSearch = false
+    override val hasQuickSearch = true
     override val supportedTypes = setOf(TvType.Movie, TvType.TvSeries)
 
     private val userAgent =
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+
+    @Volatile
+    private var cachedSearchJ: String? = null
+
+    @Volatile
+    private var cachedSearchS: Long = 0L
+
+    @Volatile
+    private var cachedSearchExpiryMs: Long = 0L
 
     private val requestHeaders: Map<String, String>
         get() = mapOf("User-Agent" to userAgent, "Referer" to "$mainUrl/")
@@ -116,8 +126,111 @@ class HDFilmDelisi : MainAPI() {
         }
     }
 
-    // Site aramayı jetonla korunan bir API'den veriyor; bu sürümde arama yok.
-    override suspend fun search(query: String): List<SearchResponse> = emptyList()
+    private fun normalizePosterUrl(afis: String?): String? {
+        val raw = afis?.trim().orEmpty()
+        if (raw.isBlank() || raw.equals("null", ignoreCase = true)) return null
+        return when {
+            raw.startsWith("http://") || raw.startsWith("https://") -> raw
+            raw.startsWith("//") -> "https:$raw"
+            raw.startsWith("/") -> "https://img.hdfilmdelisi1.com$raw"
+            else -> "https://img.hdfilmdelisi1.com/$raw"
+        }
+    }
+
+    private suspend fun getSearchToken(forceRefresh: Boolean): Pair<String, Long>? {
+        val now = System.currentTimeMillis()
+        val j = cachedSearchJ
+        if (!forceRefresh && !j.isNullOrBlank() && now < cachedSearchExpiryMs) {
+            return j to cachedSearchS
+        }
+        return runCatching {
+            val resp = app.get(
+                "$mainUrl/api/arama/jeton",
+                headers = requestHeaders + ("Accept" to "application/json, */*")
+            )
+            if (!resp.isSuccessful) return null
+            val node = mapper.readTree(resp.text)
+            val newJ = node.path("j").asText("").trim()
+            val newS = node.path("s").asLong(0L)
+            val sure = node.path("sure").asLong(1800L)
+            if (newJ.isBlank() || newS <= 0L) return null
+            cachedSearchJ = newJ
+            cachedSearchS = newS
+            cachedSearchExpiryMs = now + maxOf(60L, sure - 60L) * 1000L
+            newJ to newS
+        }.getOrNull()
+    }
+
+    private suspend fun fetchSearch(encodedQuery: String, token: Pair<String, Long>) =
+        app.get(
+            "$mainUrl/api/search?q=$encodedQuery",
+            headers = requestHeaders + mapOf(
+                "Accept" to "application/json, */*",
+                "X-Hdfd-J" to token.first,
+                "X-Hdfd-S" to token.second.toString()
+            )
+        )
+
+    private fun parseSearchArray(arr: JsonNode?, isSeries: Boolean): List<Pair<String, SearchResponse>> {
+        if (arr == null || !arr.isArray) return emptyList()
+        val out = ArrayList<Pair<String, SearchResponse>>(arr.size())
+        for (node in arr) {
+            val slug = node.path("slug").asText("").trim()
+            if (slug.isBlank()) continue
+            val title = node.path("baslik").asText("").trim()
+                .ifBlank { node.path("orijinalBaslik").asText("").trim() }
+            if (title.isBlank()) continue
+            val origTitle = node.path("orijinalBaslik").asText("").trim()
+            val poster = normalizePosterUrl(node.path("afis").asText(null))
+            val year = node.path("yayinYili").asInt(0).takeIf { it > 0 }
+            val imdb = node.path("imdbPuani").asDouble(0.0).takeIf { it > 0.0 && it <= 10.0 }
+            val itemUrl = if (isSeries) "$mainUrl/dizi/$slug" else "$mainUrl/film/$slug"
+            val item: SearchResponse = if (isSeries) {
+                newTvSeriesSearchResponse(title, itemUrl, TvType.TvSeries) {
+                    this.posterUrl = poster
+                    this.year = year
+                    if (imdb != null) this.score = Score.from10(imdb)
+                }
+            } else {
+                newMovieSearchResponse(title, itemUrl, TvType.Movie) {
+                    this.posterUrl = poster
+                    this.year = year
+                    if (imdb != null) this.score = Score.from10(imdb)
+                }
+            }
+            out.add("$title|$origTitle" to item)
+        }
+        return out
+    }
+
+    override suspend fun quickSearch(query: String): List<SearchResponse> = search(query)
+
+    override suspend fun search(query: String): List<SearchResponse> {
+        val q = query.trim()
+        if (q.isBlank()) return emptyList()
+        val encoded = URLEncoder.encode(q, "UTF-8")
+
+        var token = getSearchToken(forceRefresh = false) ?: return emptyList()
+        var resp = fetchSearch(encoded, token)
+        if (resp.code == 403) {
+            token = getSearchToken(forceRefresh = true) ?: return emptyList()
+            resp = fetchSearch(encoded, token)
+        }
+        if (!resp.isSuccessful) return emptyList()
+
+        val root = runCatching { mapper.readTree(resp.text) }.getOrNull() ?: return emptyList()
+        val combined = ArrayList<Pair<String, SearchResponse>>()
+        combined.addAll(parseSearchArray(root.path("results"), isSeries = false))
+        combined.addAll(parseSearchArray(root.path("series"), isSeries = true))
+
+        val qLower = q.lowercase()
+        val exact = combined.filter { (keys, _) ->
+            keys.lowercase().split("|").any { it == qLower || it.startsWith(qLower) }
+        }
+        val exactUrls = exact.map { it.second.url }.toHashSet()
+        val rest = combined.filterNot { it.second.url in exactUrls }
+        return (exact + rest).map { it.second }
+    }
 
     override suspend fun load(url: String): LoadResponse? {
         val isSeries = url.contains("/dizi/")

@@ -42,7 +42,7 @@ class HDFilmDelisi : MainAPI() {
     override var name = "HDFilmDelisi"
     override val hasMainPage = true
     override var lang = "tr"
-    override val hasQuickSearch = true
+    override val hasQuickSearch = false
     override val supportedTypes = setOf(TvType.Movie, TvType.TvSeries)
 
     private val userAgent =
@@ -57,8 +57,43 @@ class HDFilmDelisi : MainAPI() {
     @Volatile
     private var cachedSearchExpiryMs: Long = 0L
 
+    @Volatile
+    private var lastLoadedPage: Pair<String, String>? = null
+
     private val requestHeaders: Map<String, String>
-        get() = mapOf("User-Agent" to userAgent, "Referer" to "$mainUrl/")
+        get() = mapOf(
+            "User-Agent" to userAgent,
+            "Accept" to "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+            "Accept-Language" to "tr-TR,tr;q=0.9,en-US;q=0.8,en;q=0.7",
+            "Referer" to "$mainUrl/",
+            "Sec-Fetch-Dest" to "document",
+            "Sec-Fetch-Mode" to "navigate",
+            "Sec-Fetch-Site" to "same-origin",
+            "Upgrade-Insecure-Requests" to "1"
+        )
+
+    private val apiHeaders: Map<String, String>
+        get() = mapOf(
+            "User-Agent" to userAgent,
+            "Accept" to "application/json, */*",
+            "Accept-Language" to "tr-TR,tr;q=0.9,en-US;q=0.8,en;q=0.7",
+            "Referer" to "$mainUrl/",
+            "Sec-Fetch-Dest" to "empty",
+            "Sec-Fetch-Mode" to "cors",
+            "Sec-Fetch-Site" to "same-origin"
+        )
+
+    private suspend fun fetchPageText(url: String): String {
+        var lastError: Throwable? = null
+        repeat(2) {
+            try {
+                return app.get(url, headers = requestHeaders, timeout = 30L).text
+            } catch (e: Throwable) {
+                lastError = e
+            }
+        }
+        throw lastError ?: RuntimeException("Failed to fetch $url")
+    }
 
     private val mapper = ObjectMapper()
 
@@ -92,7 +127,7 @@ class HDFilmDelisi : MainAPI() {
         if (!paged && page > 1) return newHomePageResponse(request.name, emptyList(), false)
 
         val url = if (page > 1) "$mainUrl/$path/sayfa/$page" else "$mainUrl/$path"
-        val document = app.get(url, headers = requestHeaders).document
+        val document = Jsoup.parse(fetchPageText(url), url)
 
         val items = document.select("a.poster[href]")
             .mapNotNull { it.toSearchResult() }
@@ -146,7 +181,8 @@ class HDFilmDelisi : MainAPI() {
         return runCatching {
             val resp = app.get(
                 "$mainUrl/api/arama/jeton",
-                headers = requestHeaders + ("Accept" to "application/json, */*")
+                headers = apiHeaders,
+                timeout = 20L
             )
             if (!resp.isSuccessful) return null
             val node = mapper.readTree(resp.text)
@@ -164,11 +200,11 @@ class HDFilmDelisi : MainAPI() {
     private suspend fun fetchSearch(encodedQuery: String, token: Pair<String, Long>) =
         app.get(
             "$mainUrl/api/search?q=$encodedQuery",
-            headers = requestHeaders + mapOf(
-                "Accept" to "application/json, */*",
+            headers = apiHeaders + mapOf(
                 "X-Hdfd-J" to token.first,
                 "X-Hdfd-S" to token.second.toString()
-            )
+            ),
+            timeout = 20L
         )
 
     private fun parseSearchArray(arr: JsonNode?, isSeries: Boolean): List<Pair<String, SearchResponse>> {
@@ -235,7 +271,9 @@ class HDFilmDelisi : MainAPI() {
     override suspend fun load(url: String): LoadResponse? {
         val isSeries = url.contains("/dizi/")
         val pageUrl = if (isSeries) url.substringBefore("/sezon-") else url
-        val document = app.get(pageUrl, headers = requestHeaders).document
+        val pageHtml = fetchPageText(pageUrl)
+        lastLoadedPage = pageUrl to pageHtml
+        val document = Jsoup.parse(pageHtml, pageUrl)
 
         val nodes = jsonLdNodes(document)
         val main = nodes.firstOrNull {
@@ -316,11 +354,12 @@ class HDFilmDelisi : MainAPI() {
             node.path("url").asText().takeIf { it.isNotBlank() }
         }.getOrNull() ?: data
 
-        val userAgent =
-            "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        val responseText = runCatching {
-            app.get(targetUrl, headers = mapOf("User-Agent" to userAgent)).text
-        }.getOrNull() ?: return false
+        val cached = lastLoadedPage
+        val responseText = if (cached != null && cached.first == targetUrl) {
+            cached.second
+        } else {
+            runCatching { fetchPageText(targetUrl) }.getOrNull() ?: return false
+        }
 
         val r1 = Regex("""\\?"(?:videoUrl|embedUrl|url)\\?":\s*\\?"(https?:\\?/\\?/(?:player\.vidmody\.com|pl\.vixolity\.com)\\?/.*?[^"\\]+)\\?"""")
         val r2 = Regex("""(https?:\\?/\\?/(?:player\.vidmody\.com|pl\.vixolity\.com)\\?/[a-zA-Z0-9=_-]+)""")

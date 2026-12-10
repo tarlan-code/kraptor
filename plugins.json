@@ -313,7 +313,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cizgimax.online",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 43105,
+    "fileSize": 45322,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -323,12 +323,12 @@
     "tvTypes": [
       "Cartoon"
     ],
-    "version": 36,
+    "version": 37,
     "internalName": "CizgiMax",
     "description": "ÇizgiMax ile Çizgi Film izlemek artık daha kolay, donmadan full hd ve reklamsız bir sitedir, içerisinde 700 den fazla çizgi film olan, Bu site bu işi profesyonelce yapıyor.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/CizgiMax.cs3",
     "name": "CizgiMax",
-    "fileHash": "sha256-f7e6b6b39280fb8eec95fcbe3e14e671a3342a8349a2c4e4ac1417f65282a889"
+    "fileHash": "sha256-7be19cb608305f6ec371bebd6dd63331842f2d074385bd9b7081256ce5304912"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cizgivedizi.com",

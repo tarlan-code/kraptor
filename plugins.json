@@ -807,7 +807,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.film&sz=%size%",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 36210,
+    "fileSize": 36844,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -817,12 +817,12 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 71,
+    "version": 72,
     "internalName": "FilmMakinesi",
     "description": "Film Makinesi, en yeni ve en güncel filmleri sitemizde full HD kalite farkı ile izleyebilirsiniz. HD film izle denildiğinde akla gelen en kaliteli film izleme sitesi.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/FilmMakinesi.cs3",
     "name": "FilmMakinesi",
-    "fileHash": "sha256-5b390e5a4f4d0dbe82154bab43928140f7aeab6456165c03fbda83537ed6c59f"
+    "fileHash": "sha256-6c6f72a283525dbeafbd9c2d4564937b266e49f89bbe20d5ad82d63177ba351c"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.filmmodu.one/&size=128",
@@ -951,7 +951,7 @@
     "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.hdfilmcehennemi.land&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 73318,
+    "fileSize": 75588,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -962,18 +962,18 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 107,
+    "version": 108,
     "internalName": "HDFilmCehennemi",
     "description": "HDFilmCehennemi (hdfilmcehennemi.land) - SetFilmIzle altyapısı",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/HDFilmCehennemi.cs3",
     "name": "HDFilmCehennemi",
-    "fileHash": "sha256-041d3263e51c6a6fcd3298d955961adfce8cb542e728fefdae5359887a17d78c"
+    "fileHash": "sha256-5b63dc2eec2f35ab6f806523642b7d66a4c7ed884f59863e6baf3f6378f97a45"
   },
   {
     "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hdfilmdelisi.one/&size=128",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 31477,
+    "fileSize": 37468,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -982,12 +982,12 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 21,
+    "version": 22,
     "internalName": "HDFilmDelisi",
     "description": "En yeni ve popüler filmleri Türkçe dublaj ve altyazı seçenekleriyle Full HD kalitede izleyin. Binlerce film tek tıkla sizlerle!",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/HDFilmDelisi.cs3",
     "name": "HDFilmDelisi",
-    "fileHash": "da5b7de6b168d1e6c17c79779d07c90e087cb20103a95674e12edde92db98787"
+    "fileHash": "sha256-cdbb70de940bd01b47f55790a0812b330a25d7ab3c5387ebedbfc6f4973db9c4"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://hintdizi.com&size=128",

@@ -56,12 +56,24 @@ jobs:
         with:
           packages: "platform-tools platforms;android-35"
 
+      - name: Gradle Kur ve Önbellekle
+        uses: gradle/actions/setup-gradle@v4
+
       - name: Kaynaktan Eklentileri Derle
         run: |
           cd $GITHUB_WORKSPACE/src
           chmod +x gradlew
           set -o pipefail
-          ./gradlew make --stacktrace 2>&1 | tee $GITHUB_WORKSPACE/derleme.log
+          for attempt in 1 2 3; do
+            if ./gradlew make --stacktrace 2>&1 | tee $GITHUB_WORKSPACE/derleme.log; then
+              break
+            fi
+            if [ "$attempt" -eq 3 ]; then
+              exit 1
+            fi
+            echo "Gradle deneme $attempt başarısız, 10 sn sonra tekrar deneniyor..."
+            sleep 10
+          done
           ls */build/*.cs3
           cp */build/*.cs3 $GITHUB_WORKSPACE/builds/
           python3 .github/scripts/katalog_guncelle.py $GITHUB_WORKSPACE/builds */build/*.cs3

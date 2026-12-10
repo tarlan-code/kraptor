@@ -807,7 +807,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.film&sz=%size%",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 36844,
+    "fileSize": 38116,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -817,12 +817,12 @@
     "tvTypes": [
       "Movie"
     ],
-    "version": 72,
+    "version": 73,
     "internalName": "FilmMakinesi",
     "description": "Film Makinesi, en yeni ve en güncel filmleri sitemizde full HD kalite farkı ile izleyebilirsiniz. HD film izle denildiğinde akla gelen en kaliteli film izleme sitesi.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/FilmMakinesi.cs3",
     "name": "FilmMakinesi",
-    "fileHash": "sha256-6c6f72a283525dbeafbd9c2d4564937b266e49f89bbe20d5ad82d63177ba351c"
+    "fileHash": "sha256-0d04cc0cfa462271b09048a57126b71f8162c44ed486e9736c2a12377bdf05b9"
   },
   {
     "iconUrl": "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.filmmodu.one/&size=128",

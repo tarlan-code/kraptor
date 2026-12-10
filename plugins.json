@@ -313,7 +313,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cizgimax.online",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 42925,
+    "fileSize": 43105,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -323,18 +323,18 @@
     "tvTypes": [
       "Cartoon"
     ],
-    "version": 35,
+    "version": 36,
     "internalName": "CizgiMax",
     "description": "ÇizgiMax ile Çizgi Film izlemek artık daha kolay, donmadan full hd ve reklamsız bir sitedir, içerisinde 700 den fazla çizgi film olan, Bu site bu işi profesyonelce yapıyor.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/CizgiMax.cs3",
     "name": "CizgiMax",
-    "fileHash": "sha256-c73a7a4b501abede028702d27790fe1681e15e56697fb0ea382b70c9c3d40950"
+    "fileHash": "sha256-f7e6b6b39280fb8eec95fcbe3e14e671a3342a8349a2c4e4ac1417f65282a889"
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=cizgivedizi.com",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/tarlan-code/kraptor",
-    "fileSize": 42190,
+    "fileSize": 42769,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -343,12 +343,12 @@
     "tvTypes": [
       "Cartoon"
     ],
-    "version": 46,
+    "version": 47,
     "internalName": "CizgiveDizi",
     "description": "Ücretsiz bir şekilde çizgi dizi, dizi, anime ve daha fazlasını eski-yeni demeden izleyebilirsiniz.",
     "url": "https://raw.githubusercontent.com/tarlan-code/kraptor/builds/CizgiveDizi.cs3",
     "name": "CizgiveDizi",
-    "fileHash": "sha256-1594e3d6b1a9d1426b358905e517e51eb3ac9cd5c89f6a557b7ccbfa67c98330"
+    "fileHash": "sha256-e12c34dc7e8ca24981c9e3fcd67b0a7cdacb551b4cd07aea69e552b39a5f8221"
   },
   {
     "iconUrl": "https://www.ddizi.im/images/logo.png",
